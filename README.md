@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/Zhenyu98/FMCW-Signal-Processing-Toolbox/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Zhenyu98/FMCW-Signal-Processing-Toolbox?style=for-the-badge&logo=github"></a>
-  <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge"></a>
+  <a href="LICENSE"><img alt="License MITNC-1.0" src="https://img.shields.io/badge/License-MITNC--1.0-red.svg?style=for-the-badge"></a>
   <a href="https://www.mathworks.com/products/matlab.html"><img alt="MATLAB R2025b" src="https://img.shields.io/badge/MATLAB-R2025b-0076A8?style=for-the-badge&logo=mathworks&logoColor=white"></a>
   <a href="#validation-and-tests"><img alt="Tests 32 passed" src="https://img.shields.io/badge/tests-32%20passed-brightgreen?style=for-the-badge"></a>
 </p>
@@ -468,7 +468,7 @@ Issues and pull requests are welcome. Include a minimal reproduction and the rel
 
 ## License
 
-See [MIT License](LICENSE) for the project license and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for third-party attribution and applicable terms. Retain the original author notices and citations when using the corresponding implementations. The third-party notes are currently in Simplified Chinese.
+See [MIT + NO CLAUDE (MITNC-1.0)](LICENSE) for the project license and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for third-party attribution and applicable terms. Retain the original author notices and citations when using the corresponding implementations. The third-party notes are currently in Simplified Chinese.
 
 ## Star History
 

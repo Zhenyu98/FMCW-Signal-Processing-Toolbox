@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/Zhenyu98/FMCW-Signal-Processing-Toolbox/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Zhenyu98/FMCW-Signal-Processing-Toolbox?style=for-the-badge&logo=github"></a>
-  <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge"></a>
+  <a href="LICENSE"><img alt="License MITNC-1.0" src="https://img.shields.io/badge/License-MITNC--1.0-red.svg?style=for-the-badge"></a>
   <a href="https://www.mathworks.com/products/matlab.html"><img alt="MATLAB R2025b" src="https://img.shields.io/badge/MATLAB-R2025b-0076A8?style=for-the-badge&logo=mathworks&logoColor=white"></a>
   <a href="#验证与测试"><img alt="Tests 32 passed" src="https://img.shields.io/badge/tests-32%20passed-brightgreen?style=for-the-badge"></a>
 </p>
@@ -462,7 +462,7 @@ FMCW-Signal-Processing-Toolbox/
 
 ## 许可
 
-项目许可见 [MIT License](LICENSE)。第三方参考实现的版权与适用条款见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)，使用相关代码时请保留原作者声明及引用。
+项目许可见 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE)。第三方参考实现的版权与适用条款见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)，使用相关代码时请保留原作者声明及引用。
 
 ## Star History
 
