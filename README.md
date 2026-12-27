@@ -452,6 +452,8 @@ If the toolbox helps your research, you can cite it as:
 }
 ```
 
+We thank Emre Kurtoglu and Mohammad Mahbubur Rahman for sharing [FMCW MIMO Radar Simulation](https://github.com/ekurtgl/FMCW-MIMO-Radar-Simulation). Their [Boulic walking example](https://github.com/ekurtgl/FMCW-MIMO-Radar-Simulation/blob/main/FMCW_sim_v4.m) inspired the use of 3D scatterer trajectories in our [human motion radar demo](signal/demo_human_motion_radar_echo.m).
+
 The toolbox builds on the following work; the original author notices are kept in the corresponding files:
 
 - [TDMA-MIMO](https://github.com/DingdongD/TDMA-MIMO), by Xuliang Yu and collaborators: reference implementations for range/Doppler FFT, CFAR, peak grouping, Doppler compensation, and point cloud DOA wrappers. For these components, also cite X. Yu, Z. Cao, Z. Wu, C. Song, J. Zhu and Z. Xu, "A Novel Potential Drowning Detection System Based on Millimeter-Wave Radar," *ICARCV 2022*, doi: 10.1109/ICARCV57592.2022.10004245.
