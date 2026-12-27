@@ -448,14 +448,14 @@ FMCW-Signal-Processing-Toolbox/
 
 我们借鉴了许多优秀的工作，感谢以下项目对本项目的启发：
 
-- [FMCW MIMO Radar Simulation](https://github.com/ekurtgl/FMCW-MIMO-Radar-Simulation)（Emre Kurtoglu 和 Mohammad Mahbubur Rahman）。本工具箱的[人体运动雷达回波示例](signal/demo_human_motion_radar_echo.m)参考了该项目的 [Boulic 步行仿真](https://github.com/ekurtgl/FMCW-MIMO-Radar-Simulation/blob/main/FMCW_sim_v4.m)，用人体各散射点的三维轨迹描述行走过程。
-- [TDMA-MIMO](https://github.com/DingdongD/TDMA-MIMO)（Xuliang Yu 等）：点云模块的 range/Doppler FFT、CFAR、峰值聚焦、Doppler 补偿和 DOA 包装的原始参考实现。使用相关代码请同时引用：X. Yu, Z. Cao, Z. Wu, C. Song, J. Zhu and Z. Xu, "A Novel Potential Drowning Detection System Based on Millimeter-Wave Radar," *ICARCV 2022*, doi: 10.1109/ICARCV57592.2022.10004245.
-- [OpenRadar](https://github.com/PreSenseRadar/OpenRadar)：`separable_ca` CFAR、`py_doppler` 峰值分组和 `py_full_variance` DOA 峰值搜索的参考行为。
-- [TI mmWave GTRACK](https://www.ti.com/tool/MMWAVE-SDK)：航迹生命周期状态机的设计思路。
-- Z. Zhang, Z. Shi, and Y. Gu, "Ziv-Zakai bound for DOAs estimation," *IEEE Trans. Signal Process.*, vol. 71, pp. 136-149, 2023：`performance/` 中的 ZZB 参考实现（作者 Zongyu Zhang）。
-- `source-number-estimation/` 中的牛顿插值信源数估计脚本由 Jerry Yang 编写。
-- `utils/DCA_Connet/` 中的 mmWave Studio 自动采集脚本基于 TI 官方 Lua 示例，MATLAB 封装由 Xuliang 编写。
-- MathWorks Radar Toolbox 的 `radarTransceiver`、`backscatterPedestrian`、`widebandTwoRayChannel` 提供了可选的官方场景信号源。
+- [FMCW MIMO Radar Simulation](https://github.com/ekurtgl/FMCW-MIMO-Radar-Simulation) —— [人体运动雷达回波示例](signal/demo_human_motion_radar_echo.m)中的 [Boulic 步行模型](https://github.com/ekurtgl/FMCW-MIMO-Radar-Simulation/blob/main/FMCW_sim_v4.m)。
+- [TDMA-MIMO](https://github.com/DingdongD/TDMA-MIMO) —— 距离与多普勒处理、CFAR 检测、峰值分组、多普勒补偿和测角（[ICARCV 2022 论文](https://doi.org/10.1109/ICARCV57592.2022.10004245)）。
+- [OpenRadar](https://github.com/PreSenseRadar/OpenRadar) —— CFAR 检测、峰值分组和角度谱峰值搜索。
+- [TI mmWave GTRACK](https://www.ti.com/tool/MMWAVE-SDK) —— 航迹起始、确认和删除。
+- [Ziv-Zakai Bound for DOAs Estimation](https://sites.google.com/view/yujiegu/code) —— 多信源测角性能下界的 MATLAB 实现（[IEEE TSP 论文](https://doi.org/10.1109/TSP.2022.3229946)）。
+- [DNI Source Number Estimation](https://github.com/bloodnightmare/DNI-source-number-estimation) —— 基于牛顿插值的信源数估计。
+- [TI mmWave Studio](https://www.ti.com/tool/MMWAVE-STUDIO) 和 [RadarConfigure](https://github.com/DingdongD/RadarConfigure#one-click-for-all) —— 通过 Lua 和 MATLAB 自动控制 [DCA1000](https://www.ti.com/tool/DCA1000EVM) 采集数据。
+- [MathWorks Radar Toolbox](https://www.mathworks.com/products/radar.html) —— 雷达收发机、行人散射和双径传播模型。
 
 ## 贡献
 

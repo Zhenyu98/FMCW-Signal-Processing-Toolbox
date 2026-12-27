@@ -452,16 +452,16 @@ If the toolbox helps your research, you can cite it as:
 }
 ```
 
-We drew on a wealth of excellent work and thank the people behind the following projects for inspiring this toolbox.
+We drew on a wealth of excellent work and are grateful to the following projects for inspiring this toolbox.
 
-- [FMCW MIMO Radar Simulation](https://github.com/ekurtgl/FMCW-MIMO-Radar-Simulation) by Emre Kurtoglu and Mohammad Mahbubur Rahman. Their [Boulic walking example](https://github.com/ekurtgl/FMCW-MIMO-Radar-Simulation/blob/main/FMCW_sim_v4.m) inspired the use of 3D scatterer trajectories in our [human motion radar demo](signal/demo_human_motion_radar_echo.m).
-- [TDMA-MIMO](https://github.com/DingdongD/TDMA-MIMO), by Xuliang Yu and collaborators: reference implementations for range/Doppler FFT, CFAR, peak grouping, Doppler compensation, and point cloud DOA wrappers. For these components, also cite X. Yu, Z. Cao, Z. Wu, C. Song, J. Zhu and Z. Xu, "A Novel Potential Drowning Detection System Based on Millimeter-Wave Radar," *ICARCV 2022*, doi: 10.1109/ICARCV57592.2022.10004245.
-- [OpenRadar](https://github.com/PreSenseRadar/OpenRadar): reference behavior for `separable_ca` CFAR, `py_doppler` peak grouping, and `py_full_variance` DOA peak search.
-- [TI mmWave GTRACK](https://www.ti.com/tool/MMWAVE-SDK): track lifecycle design.
-- Z. Zhang, Z. Shi, and Y. Gu, "Ziv-Zakai bound for DOAs estimation," *IEEE Trans. Signal Process.*, vol. 71, pp. 136-149, 2023: the ZZB reference implementation in `performance/`, authored by Zongyu Zhang.
-- Jerry Yang: Newton-interpolation source-number estimation scripts in `source-number-estimation/`.
-- TI mmWave Studio Lua examples and Xuliang's MATLAB wrappers: the mmWave Studio / DCA1000 acquisition helpers in `utils/DCA_Connet/`.
-- MathWorks Radar Toolbox: optional scene sources using `radarTransceiver`, `backscatterPedestrian`, and `widebandTwoRayChannel`.
+- [FMCW MIMO Radar Simulation](https://github.com/ekurtgl/FMCW-MIMO-Radar-Simulation) — [Boulic walking model](https://github.com/ekurtgl/FMCW-MIMO-Radar-Simulation/blob/main/FMCW_sim_v4.m) for our [human motion radar demo](signal/demo_human_motion_radar_echo.m).
+- [TDMA-MIMO](https://github.com/DingdongD/TDMA-MIMO) — Range and Doppler processing, CFAR detection, peak grouping, Doppler compensation, and angle estimation ([ICARCV 2022 paper](https://doi.org/10.1109/ICARCV57592.2022.10004245)).
+- [OpenRadar](https://github.com/PreSenseRadar/OpenRadar) — CFAR detection, peak grouping, and angle spectrum peak search.
+- [TI mmWave GTRACK](https://www.ti.com/tool/MMWAVE-SDK) — Track initiation, confirmation, and deletion.
+- [Ziv-Zakai Bound for DOAs Estimation](https://sites.google.com/view/yujiegu/code) — MATLAB code for evaluating multi-source direction-of-arrival estimation bounds ([IEEE TSP paper](https://doi.org/10.1109/TSP.2022.3229946)).
+- [DNI Source Number Estimation](https://github.com/bloodnightmare/DNI-source-number-estimation) — Source counting using Newton interpolation.
+- [TI mmWave Studio](https://www.ti.com/tool/MMWAVE-STUDIO) & [RadarConfigure](https://github.com/DingdongD/RadarConfigure#one-click-for-all) — Automated [DCA1000](https://www.ti.com/tool/DCA1000EVM) data capture with Lua and MATLAB.
+- [MathWorks Radar Toolbox](https://www.mathworks.com/products/radar.html) — Radar transceiver, pedestrian backscatter, and two-ray propagation models.
 
 ## Contributing
 
