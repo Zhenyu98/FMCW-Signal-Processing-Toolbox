@@ -446,7 +446,7 @@ FMCW-Signal-Processing-Toolbox/
 }
 ```
 
-本工具箱借鉴了以下工作，感谢各位作者和贡献者。
+我们借鉴了许多优秀的工作，感谢以下项目对本项目的启发：
 
 - [FMCW MIMO Radar Simulation](https://github.com/ekurtgl/FMCW-MIMO-Radar-Simulation)（Emre Kurtoglu 和 Mohammad Mahbubur Rahman）。本工具箱的[人体运动雷达回波示例](signal/demo_human_motion_radar_echo.m)参考了该项目的 [Boulic 步行仿真](https://github.com/ekurtgl/FMCW-MIMO-Radar-Simulation/blob/main/FMCW_sim_v4.m)，用人体各散射点的三维轨迹描述行走过程。
 - [TDMA-MIMO](https://github.com/DingdongD/TDMA-MIMO)（Xuliang Yu 等）：点云模块的 range/Doppler FFT、CFAR、峰值聚焦、Doppler 补偿和 DOA 包装的原始参考实现。使用相关代码请同时引用：X. Yu, Z. Cao, Z. Wu, C. Song, J. Zhu and Z. Xu, "A Novel Potential Drowning Detection System Based on Millimeter-Wave Radar," *ICARCV 2022*, doi: 10.1109/ICARCV57592.2022.10004245.
