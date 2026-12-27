@@ -446,10 +446,9 @@ FMCW-Signal-Processing-Toolbox/
 }
 ```
 
-感谢 Emre Kurtoglu 和 Mohammad Mahbubur Rahman 分享 [FMCW MIMO Radar Simulation](https://github.com/ekurtgl/FMCW-MIMO-Radar-Simulation)。本工具箱的[人体运动雷达回波示例](signal/demo_human_motion_radar_echo.m)参考了该项目的 [Boulic 步行仿真](https://github.com/ekurtgl/FMCW-MIMO-Radar-Simulation/blob/main/FMCW_sim_v4.m)，用人体各散射点的三维轨迹描述行走过程。
+本工具箱借鉴了以下工作，感谢各位作者和贡献者。
 
-以下工作被吸收进了本工具箱，对应文件的文件头保留了原作者信息：
-
+- [FMCW MIMO Radar Simulation](https://github.com/ekurtgl/FMCW-MIMO-Radar-Simulation)（Emre Kurtoglu 和 Mohammad Mahbubur Rahman）。本工具箱的[人体运动雷达回波示例](signal/demo_human_motion_radar_echo.m)参考了该项目的 [Boulic 步行仿真](https://github.com/ekurtgl/FMCW-MIMO-Radar-Simulation/blob/main/FMCW_sim_v4.m)，用人体各散射点的三维轨迹描述行走过程。
 - [TDMA-MIMO](https://github.com/DingdongD/TDMA-MIMO)（Xuliang Yu 等）：点云模块的 range/Doppler FFT、CFAR、峰值聚焦、Doppler 补偿和 DOA 包装的原始参考实现。使用相关代码请同时引用：X. Yu, Z. Cao, Z. Wu, C. Song, J. Zhu and Z. Xu, "A Novel Potential Drowning Detection System Based on Millimeter-Wave Radar," *ICARCV 2022*, doi: 10.1109/ICARCV57592.2022.10004245.
 - [OpenRadar](https://github.com/PreSenseRadar/OpenRadar)：`separable_ca` CFAR、`py_doppler` 峰值分组和 `py_full_variance` DOA 峰值搜索的参考行为。
 - [TI mmWave GTRACK](https://www.ti.com/tool/MMWAVE-SDK)：航迹生命周期状态机的设计思路。
